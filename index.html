@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Interactive PlutoPay product prototype by Kawe Ebadi" name="description"/>
+<title>PlutoPay – Interactive Prototype</title>
+<link rel="stylesheet" href="css/app.css"/>
+</head>
+<body>
+<main class="page">
+<section aria-labelledby="page-title" class="intro">
+<div class="eyebrow">Interactive product prototype · Demo data</div>
+<h1 id="page-title">Pluto<br/>Pay</h1>
+<p class="lede">A focused, code-based extension of the original UX case study. Three core flows turn the Figma concept into something people can actually use and test.</p>
+<div class="meta">
+<div><span class="label">Role</span><span class="value">Product Design &amp; Prototyping</span></div>
+<div><span class="label">Scope</span><span class="value">3 testable flows</span></div>
+<div><span class="label">Format</span><span class="value">Responsive web prototype</span></div>
+<div><span class="label">Focus</span><span class="value">Clarity &amp; control</span></div>
+</div>
+</section>
+<section aria-label="Interactive PlutoPay mobile prototype" class="device">
+<div class="app">
+<div class="statusbar"><span>9:41</span><span>● 5G ▰</span></div>
+<div class="screen" id="screen">
+<section class="view active" data-view="home">
+<header class="hero">
+<div class="topline"><div class="brand">PlutoPay</div><div aria-label="Profile" class="avatar">KE</div></div>
+<div class="balance-label">Available this month</div>
+<div class="balance-row"><div class="balance" id="balance">€2,247.80</div><div class="delta">+8.2% vs. Nov</div></div>
+<div class="sync-status"><i></i>Demo bank connection · sample data</div>
+</header>
+<div class="content">
+<div aria-label="Quick actions" class="quick-grid">
+<button class="quick" data-open="add"><span class="quick-icon">€</span>Cash expense</button>
+<button class="quick" data-nav="subscriptions"><span class="quick-icon">◫</span>Subscriptions</button>
+<button class="quick" data-nav="savings"><span class="quick-icon">◎</span>Save</button>
+</div>
+<div class="section-head"><h2>Coming up</h2><button class="text-button" data-nav="subscriptions">View all</button></div>
+<button aria-label="Open Netflix subscription details" class="alert-card" data-open="netflix">
+<span class="alert-icon">N</span><span><strong>Netflix renews tomorrow</strong><span>Monthly subscription</span></span><span class="price">€17.99</span>
+</button>
+<div class="section-head"><h2>Bank activity</h2><button class="text-button">This month</button></div>
+<div class="transactions" id="transactions">
+<div class="transaction"><span class="t-icon">🛒</span><span><strong>REWE</strong><span>Today · Groceries</span></span><span class="amount">−€42.60</span></div>
+<div class="transaction"><span class="t-icon">↙</span><span><strong>Salary</strong><span>02 Dec · Income</span></span><span class="amount income">+€2,600.00</span></div>
+<div class="transaction"><span class="t-icon">🚆</span><span><strong>KVB</strong><span>01 Dec · Transport</span></span><span class="amount">−€49.00</span></div>
+</div>
+</div>
+</section>
+<section class="view" data-view="add">
+<div class="screen-title"><button aria-label="Back" class="back" data-nav="home">‹</button><h2>Add cash expense</h2><span style="width:34px"></span></div>
+<form class="form" id="expense-form">
+<div class="info-card"><strong>Bank sync is simulated</strong>This prototype uses sample transactions, not a real bank connection. Use this form to simulate cash purchases or missing transactions.</div>
+<div class="amount-input"><input aria-label="Expense amount" id="expense-amount" inputmode="decimal" value="24.50"/><span class="currency">€</span></div>
+<span class="field-label">Category</span>
+<div class="chips" id="category-chips">
+<button class="chip selected" data-category="Food" type="button">Food</button>
+<button class="chip" data-category="Transport" type="button">Transport</button>
+<button class="chip" data-category="Leisure" type="button">Leisure</button>
+<button class="chip" data-category="Other" type="button">Other</button>
+</div>
+<div class="field"><label for="merchant">Merchant or note</label><input id="merchant" value="Lunch with Lea"/></div>
+<div class="field"><label for="expense-date">Date</label><input id="expense-date" type="date" value="2026-12-20"/></div>
+<button class="primary" type="submit">Record cash expense</button>
+</form>
+</section>
+<section class="view" data-view="subscriptions">
+<div class="screen-title"><button aria-label="Back" class="back" data-nav="home">‹</button><h2>Subscriptions</h2><span style="width:34px"></span></div>
+<div class="content">
+<div class="section-head" style="margin-top:0"><h2><span id="subscription-total">€43.97</span> / month</h2><span style="font-size:11px;color:var(--muted)">3 active</span></div>
+<button class="subscription-card" data-open="netflix" style="width:100%;text-align:left;cursor:pointer">
+<span class="sub-row"><span class="logo">N</span><span class="grow"><strong>Netflix</strong><small>Renews tomorrow</small></span><span class="sub-price" id="netflix-list-price">€17.99</span></span>
+</button>
+<div class="subscription-card"><div class="sub-row"><div class="logo" style="background:#1db954">S</div><div class="grow"><strong>Spotify</strong><small>Renews 04 Jan</small></div><div class="sub-price">€10.99</div></div></div>
+<div class="subscription-card"><div class="sub-row"><div class="logo" style="background:#1473e6">A</div><div class="grow"><strong>Adobe</strong><small>Renews 12 Jan</small></div><div class="sub-price">€14.99</div></div></div>
+</div>
+</section>
+<section class="view" data-view="netflix">
+<div class="screen-title"><button aria-label="Back" class="back" data-nav="subscriptions">‹</button><h2>Subscription</h2><span style="width:34px"></span></div>
+<div class="detail-hero"><div class="logo">N</div><h2>Netflix</h2><p id="netflix-status">Active · Entertainment</p></div>
+<div class="detail-list">
+<div class="detail-item"><span>Price</span><strong id="netflix-detail-price">€17.99 / month</strong></div>
+<div class="detail-item"><span>Next payment</span><strong id="next-payment">Tomorrow</strong></div>
+<div class="detail-item"><span>Paid since Jan</span><strong>€197.89</strong></div>
+</div>
+<div class="detail-actions">
+<button class="secondary" id="change-plan">Change plan</button>
+<button class="secondary danger" id="cancel-sub">Cancel subscription</button>
+</div>
+</section>
+<section class="view" data-view="savings">
+<div class="screen-title"><button aria-label="Back" class="back" data-nav="home">‹</button><h2>Savings</h2><span style="width:34px"></span></div>
+<div class="content">
+<div class="goal-card"><div class="sub-row"><div class="logo" style="background:var(--mint);color:var(--green)">✦</div><div class="grow"><strong>Japan trip</strong><small>Target: €2,000</small></div><div class="sub-price" id="saved-amount">€840</div></div><div class="progress"><i id="goal-progress"></i></div><div class="goal-meta"><span id="saved-percent">42% saved</span><span id="remaining-amount">€1,160 to go</span></div></div>
+<div class="section-head"><h2>Build your saving habit</h2></div>
+<form id="savings-form">
+<span class="field-label">Choose an amount</span>
+<div class="choice-row" id="saving-choices">
+<button class="amount-choice" data-saving="25" type="button">€25</button>
+<button class="amount-choice selected" data-saving="50" type="button">€50</button>
+<button class="amount-choice" data-saving="100" type="button">€100</button>
+</div>
+<div class="field"><label for="savings-amount">Or enter another amount</label><input id="savings-amount" inputmode="decimal" value="50"/></div>
+<div class="field"><label for="saving-frequency">Contribution type</label><select id="saving-frequency"><option value="once">One-time contribution</option><option value="monthly">Repeat monthly</option></select></div>
+<button class="primary" type="submit">Continue saving</button>
+</form>
+</div>
+</section>
+</div>
+<nav aria-label="Main navigation" class="nav">
+<button class="active" data-nav="home"><span class="n-icon">⌂</span>Home</button>
+<button data-nav="subscriptions"><span class="n-icon">◫</span>Subscriptions</button>
+<button data-open="add"><span class="n-icon">€</span>Cash</button>
+<button data-nav="savings"><span class="n-icon">◎</span>Savings</button>
+</nav>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<div aria-labelledby="cancel-title" aria-modal="true" class="modal" id="cancel-modal" role="dialog">
+<div class="sheet"><h3 id="cancel-title">Cancel Netflix?</h3><p>This action only changes the demo state. To cancel a real subscription, contact the provider directly.</p><div class="sheet-actions"><button class="primary" id="confirm-cancel">Confirm cancellation</button><button class="secondary" id="keep-sub">Keep subscription</button></div></div>
+</div>
+<div aria-labelledby="plan-title" aria-modal="true" class="modal" id="plan-modal" role="dialog">
+<div class="sheet"><h3 id="plan-title">Choose a new plan</h3><p>Compare the available prototype plans. The final change must still be confirmed with the provider.</p>
+<div class="plan-options">
+<label class="plan-option"><input data-price="6.99" name="netflix-plan" type="radio" value="Standard with ads"/><span><strong>Standard with ads</strong><small>Full HD · 2 devices</small></span><span class="plan-price">€6.99</span></label>
+<label class="plan-option"><input data-price="13.99" name="netflix-plan" type="radio" value="Standard"/><span><strong>Standard</strong><small>Full HD · 2 devices · no ads</small></span><span class="plan-price">€13.99</span></label>
+<label class="plan-option"><input checked="" data-price="17.99" name="netflix-plan" type="radio" value="Premium"/><span><strong>Premium</strong><small>4K · 4 devices · no ads</small></span><span class="plan-price">€17.99</span></label>
+</div>
+<div class="sheet-actions"><button class="primary" id="confirm-plan">Review plan change</button><button class="secondary" id="close-plan">Not now</button></div>
+</div>
+</div>
+<div aria-labelledby="success-title" aria-modal="true" class="modal" id="success-modal" role="dialog">
+<div class="sheet success-sheet"><div class="success-icon">✓</div><h3 id="success-title">Done</h3><p id="success-message"></p><div class="success-detail" id="success-detail"></div><button class="primary" id="success-close">Back to overview</button></div>
+</div>
+</div>
+</section>
+<aside aria-labelledby="notes-title" class="notes">
+<h2 id="notes-title">Build decisions</h2>
+<div class="note"><strong>Focused the scope</strong><p>The original concept covered many finance features. This prototype reduces it to three repeatable tasks that can be tested.</p></div>
+<div class="note"><strong>Designed for control</strong><p>Cancellation uses a confirmation step and clearly separates PlutoPay's tracking state from the provider's final action.</p></div>
+<div class="note"><strong>Iteration after first test</strong><p>The first tester found brief messages unclear. I replaced them with persistent confirmations, added an explicit subscription end date and turned savings into a clearer contribution system.</p></div>
+<div class="note"><strong>Removed a dead end</strong><p>A second walkthrough exposed a non-functional “Change plan” button. I turned it into a complete comparison and confirmation flow with a clear provider handoff.</p></div>
+<div class="note"><strong>Clarified the product model</strong><p>A third review showed that manual expenses conflicted with automatic banking. Bank sync is now the default; manual entry is explicitly limited to cash and missing transactions.</p></div>
+<div class="honesty"><strong>AI-assisted prototyping</strong><br/>AI supported code scaffolding and interaction variants. Product scope, information hierarchy, financial microcopy, risk review and final decisions remain human-owned and should be validated with users.</div>
+</aside>
+</main>
+<script defer src="js/app.js"></script>
+<script defer src="js/expenses.js"></script>
+<script defer src="js/subscriptions.js"></script>
+<script defer src="js/savings.js"></script>
+</body>
+</html>
